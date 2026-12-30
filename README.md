@@ -4,7 +4,11 @@
 
 **Role handoffs · local tools · structured output**
 
-[Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/crewai.html) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/crewai-agents-crews-flows-and-tools) · [Open notebook](./crewai-agents-crews-flows-and-tools.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/crewai-agents-crews-flows-and-tools) · [Open notebook](./crewai-agents-crews-flows-and-tools.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![CrewAI API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/crewai.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/crewai.html)** — expand branches, search sections and inspect the learning tree.
 
 </div>
 
